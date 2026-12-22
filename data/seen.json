@@ -1,9 +1,4 @@
 [
-  "https://openai.com/academy/healthcare",
-  "https://openai.com/academy/prompting",
-  "https://openai.com/academy/sales",
-  "https://openai.com/academy/responsible-and-safe-use",
-  "https://openai.com/academy/customer-success",
   "https://openai.com/academy/getting-started",
   "https://openai.com/academy/image-generation",
   "https://openai.com/academy/skills",
@@ -4998,5 +4993,10 @@
   "https://openai.com/index/gpt-ada-physics",
   "https://openai.com/index/introducing-gpt-6-2-cyber",
   "https://best.xiaohu.ai/article/openai-eim1-goal-drift/",
-  "https://openai.com/index/gartner-2026-agentic-coding-leader"
+  "https://openai.com/index/gartner-2026-agentic-coding-leader",
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+  "https://openai.com/index/adventhealth",
+  "https://openai.com/index/dell-codex-enterprise-partnership",
+  "https://openai.com/index/malta-chatgpt-plus-partnership"
 ]
