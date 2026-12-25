@@ -1,9 +1,4 @@
 [
-  "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
-  "cmqqdbcno08taslp5yd9dbxjt",
-  "cmqqd9e3008sfslp53qupzvd1",
-  "cmqqd9e3008seslp5644lhzaa",
-  "cmqqb5ey4088oslp5vvpveegf",
   "https://openai.com/index/pacific-northwest-national-laboratory",
   "cmqqo96e30bv9slp5ds265bki",
   "cmqqjmnoj0af8slp5kb7ky21w",
@@ -4998,5 +4993,10 @@
   "https://openai.com/academy/healthcare",
   "https://openai.com/academy/finance",
   "https://openai.com/academy/writing",
-  "https://openai.com/academy/sales"
+  "https://openai.com/academy/sales",
+  "https://openai.com/academy/working-with-files",
+  "https://openai.com/academy/responsible-and-safe-use",
+  "https://openai.com/academy/research",
+  "https://openai.com/academy/brainstorming",
+  "https://openai.com/academy/customer-success"
 ]
